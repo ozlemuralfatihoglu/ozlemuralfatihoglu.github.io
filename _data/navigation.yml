@@ -1,0 +1,7 @@
+main:
+  - {title: "Ana sayfa", url: "index.html", section: home}
+  - {title: "Hakkımda", url: "hakkimda.html", section: profile}
+  - {title: "Aile rehberi", url: "aile-rehberi.html", section: guide}
+  - {title: "Akademik", url: "akademik.html", section: academic}
+  - {title: "Sık sorulanlar", url: "sorular.html", section: faq}
+  - {title: "İletişim", url: "iletisim.html", section: contact}

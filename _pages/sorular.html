@@ -1,0 +1,19 @@
+---
+layout: single
+section: faq
+permalink: /sorular.html
+title: Sık sorulan sorular
+description: Çocuklarda görme gelişimi, gözlük kullanımı, miyopi ve şaşılık hakkında ailelerden gelen sorular.
+---
+<div class="page-head"><h1>Sık sorulan sorular</h1></div>
+<div class="reader faq-list">
+<label class="find js-only"><svg><use href="#lens"/></svg><input type="search" placeholder="Sorularda ara" aria-label="Sorularda ara" maxlength="120"></label>
+<p class="empty" role="status" hidden>Bu aramayla eşleşen soru yok. Daha kısa bir sözcük deneyin.</p>
+{% assign topics = site.rehber | sort: 'order' %}
+{% for topic in topics %}
+<section class="faq-group" data-keywords="{{ topic.keywords | escape }}">
+ <h2><a href="{{ topic.key }}.html">{{ topic.title }} <svg><use href="#arrow"/></svg></a></h2>
+ {% for pair in topic.faq %}<details><summary>{{ pair.q }}</summary><p>{{ pair.a }}</p><a class="plain" href="{{ topic.key }}.html">Rehber ve kaynaklar <svg><use href="#arrow"/></svg></a></details>{% endfor %}
+</section>
+{% endfor %}
+</div>

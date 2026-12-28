@@ -1,0 +1,29 @@
+---
+---
+
+{% include base_path %}
+
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
+  <head>
+    {% include head.html %}
+
+  </head>
+
+  <body class="{{ page.section }}">
+
+    <a class="skip" href="#main">İçeriğe geç</a>
+    {% include masthead.html %}
+
+    <main id="main" tabindex="-1">{{ content }}</main>
+
+    <div class="page__footer">
+      <footer>
+        {% include footer.html %}
+      </footer>
+    </div>
+
+    {% include scripts.html %}
+
+  </body>
+</html>

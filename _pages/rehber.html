@@ -1,0 +1,12 @@
+---
+layout: single
+section: guide
+permalink: /aile-rehberi.html
+title: Aile rehberi
+description: Bebeklerde görme gelişimi, göz muayenesi, şaşılık, göz tembelliği, gözlük ve miyopi hakkında ailelerin sorularına yanıtlar.
+---
+<div class="page-head"><h1>Aile rehberi</h1><p>Çocuğunuzun göz sağlığı hakkında merak ettiklerinizi konuya veya soruya göre keşfedin.</p></div>
+{% include cards.html %}
+<section class="question-index"><h2>Aklınızdaki soru hangisi?</h2>
+{% for topic in topics %}<a href="{{ topic.key }}.html">{{ topic.question }}<svg><use href="#arrow"/></svg></a>{% endfor %}</section>
+{% include ready.html %}

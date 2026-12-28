@@ -1,0 +1,14 @@
+---
+layout: single
+---
+<article class="reader">
+ <div class="story-title"><div><p class="kicker">Aile rehberi</p><h1>{{ page.title }}</h1></div><span aria-hidden="true" class="spot art-{{ page.order }}"></span></div>
+ <div class="lead-answer"><h2>{{ page.question }}</h2><p>{{ page.intro }}</p></div>
+ {% for part in page.sections %}<h2>{{ part.title }}</h2><p>{{ part.text }}</p>{% endfor %}
+ <h2>Bu konuda sık sorulanlar</h2>
+ {% for pair in page.faq %}<details><summary>{{ pair.q }}</summary><p>{{ pair.a }}</p></details>{% endfor %}
+ <section class="references"><h2>Kaynaklar</h2>
+ {% for s in page.sources %}<a href="{{ s.url | escape }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }} <svg><use href="#outside"/></svg></a>{% endfor %}
+ </section>
+ <div class="actions"><a class="btn" href="aile-rehberi.html">Diğer konular <svg><use href="#arrow"/></svg></a><a class="plain" href="hazirlik.html">Muayeneye hazırlık <svg><use href="#chev"/></svg></a></div>
+</article>

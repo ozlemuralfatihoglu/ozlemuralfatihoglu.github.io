@@ -1,0 +1,22 @@
+---
+layout: single
+section: guide
+prep: true
+permalink: /hazirlik.html
+title: Muayeneye hazırlık
+description: İlk göz muayenesini çocuğunuza anlatmak için kısa bir öykü ve yanınıza alabileceğiniz eşyalar için yazdırılabilir liste.
+---
+<article class="reader prepare">
+ <div class="story-title"><div><p class="kicker">Birlikte okuyalım</p><h1>İlk göz muayenem</h1></div><span class="spot art-1" aria-hidden="true"></span></div>
+ <section class="lead-answer"><h2>Bugün göz doktoruna gidiyoruz</h2>
+ <p>“Önce birlikte resimlere bakabiliriz. Doktor bir gözünü kısa bir süre kapatıp diğer gözünle hangi resimleri gördüğünü sorabilir. Seçemediğin bir resim olursa ‘Bilmiyorum’ diyebilirsin.”</p>
+ <p>“Bazen doktor gözlerine damla damlatır. Biraz batabilir. Damlanın etkisini beklerken yanımızdaki kitabı sana okuyabilirim. Sonra doktor küçük bir ışıkla gözlerine bakabilir.”</p></section>
+ <h2>Yanımıza neler alalım?</h2><p>Listenizi hazırlarken size uyan maddeleri işaretleyebilirsiniz. Seçimleriniz yalnızca bu sayfa açıkken saklanır.</p>
+ <fieldset class="checks"><legend class="sr">Muayene çantası</legend>
+ {% for row in site.data.canta %}<label><input type="checkbox"><span>{{ row }}</span></label>{% endfor %}
+ </fieldset>
+ <div class="actions js-only"><button class="btn print" type="button">Listeyi yazdır</button><button class="plain reset-check" type="button">İşaretleri kaldır</button></div>
+ <h2>Muayene sonrası</h2><p>Damla kullanıldıysa bir süre yakın görüntüler bulanık gelebilir. Parlak ışık rahatsız ederse dışarıda güneş gözlüğü veya şapka işe yarayabilir. Damlaların etkisi ve takip zamanı için muayeneyi yapan hekimin açıklamalarını dikkate alın.</p>
+ <a href="muayene.html" class="plain">Muayene hakkında daha fazla bilgi <svg><use href="#arrow"/></svg></a>
+ <section class="references"><h2>Kaynaklar</h2><a href="https://www.moorfields.nhs.uk/children-and-young-people">Moorfields Eye Hospital, Children and young people</a><a href="https://www.chop.edu/centers-programs/division-ophthalmology/your-childs-appointment">Children’s Hospital of Philadelphia, Your Child’s Ophthalmology Appointment</a><a href="https://www.aapos.org/glossary/dilating-eye-drops">AAPOS, Dilating Eye Drops</a></section>
+</article>

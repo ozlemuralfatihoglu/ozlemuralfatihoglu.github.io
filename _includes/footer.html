@@ -1,0 +1,7 @@
+<div class="wrap foot-body">
+ <div><a class="brand" href="index.html"><img src="images/amblem.svg" width="48" height="44" loading="lazy" alt=""><span>{{ site.title }}<small>Göz Hastalıkları Uzmanı</small></span></a>
+ <p>Dokuz Eylül Üniversitesi Tıp Fakültesi<br>Göz Hastalıkları Anabilim Dalı, İzmir</p></div>
+ <div><h2>Site haritası</h2><nav aria-label="Alt menü">{% for link in site.data.navigation.main offset:1 %}<a href="{{ link.url }}">{{ link.title }}</a>{% endfor %}<a href="hazirlik.html">Muayeneye hazırlık</a></nav></div>
+ <div><h2>Editör iletişimi</h2><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><p>Son güncelleme {{ site.updated }}</p><a class="minor" href="kullanim.html">Kullanım ve gizlilik</a></div>
+</div>
+<div class="wrap fine">Bu site genel bilgilendirme amaçlıdır. Kişisel tanı ve tedavi için hekim muayenesi gerekir.</div>

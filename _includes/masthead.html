@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 5l7 7-7 7"/></symbol>
+ <symbol id="outside" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="chev" viewBox="0 0 24 24"><path d="m8 5 7 7-7 7"/></symbol>
+ <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6.5L21 7"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4.5v15q6-1.5 10 1 4-2.5 10-1v-15Q16 3 12 6v14.5Z"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="hamb" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+</svg>
+<header class="masthead">
+ <div class="wrap masthead__inner-wrap">
+  <a class="brand" href="index.html"><img src="images/amblem.svg" width="57" height="50" alt=""><span>Doç. Dr. Özlem Ural Fatihoğlu<small>Göz Hastalıkları Uzmanı</small></span></a>
+  <nav aria-label="Ana menü" id="site-nav">
+   {% for link in site.data.navigation.main %}
+    <a href="{{ link.url }}"{% if page.section == link.section %} aria-current="page"{% endif %}>{{ link.title }}</a>
+   {% endfor %}
+  </nav>
+  <div class="tools">
+   <button type="button" aria-label="Sitede ara" class="round open-search" aria-haspopup="dialog"><svg><use href="#lens"/></svg></button>
+   <button type="button" aria-label="Menü" class="round open-menu" aria-controls="site-nav" aria-expanded="false"><svg><use href="#hamb"/></svg></button>
+  </div>
+ </div>
+</header>

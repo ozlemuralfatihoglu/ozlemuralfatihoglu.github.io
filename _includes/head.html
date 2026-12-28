@@ -1,0 +1,20 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} | {{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta name="theme-color" content="#f3faf8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="{{ page.title | escape }} | {{ site.title }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+{% if page.section == "home" %}{% assign canonical = "/" %}{% else %}{% assign canonical = page.permalink %}{% endif %}
+<link rel="canonical" href="{{ site.url }}{{ canonical }}">
+<meta property="og:url" content="{{ site.url }}{{ canonical }}">
+<meta property="og:image" content="{{ site.url }}/images/{{ site.author.avatar }}">
+<meta property="og:image:alt" content="{{ site.title }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<link rel="icon" href="images/amblem.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">

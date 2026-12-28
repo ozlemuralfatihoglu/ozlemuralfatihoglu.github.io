@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<div class="wrap inner">
+ <nav class="crumb" aria-label="Sayfa konumu"><a href="index.html">Ana sayfa</a>{% if page.key or page.prep %}<svg><use href="#chev"/></svg><a href="aile-rehberi.html">Aile rehberi</a>{% endif %}<svg><use href="#chev"/></svg><span>{{ page.title | escape }}</span></nav>
+ {{ content }}
+</div>

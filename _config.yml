@@ -1,0 +1,25 @@
+# Academic Pages, kişisel Türkçe sürüm
+locale: tr-TR
+url: "https://ozlemuralfatihoglu.github.io"
+baseurl: ""
+repository: "ozlemuralfatihoglu/ozlemuralfatihoglu.github.io"
+title: "Doç. Dr. Özlem Ural Fatihoğlu"
+description: "Çocuk göz sağlığı ve şaşılık hakkında aileler için bilgiler, muayeneye hazırlık ve Doç. Dr. Özlem Ural Fatihoğlu’nun akademik çalışmaları."
+author:
+  name: "Doç. Dr. Özlem Ural Fatihoğlu"
+  avatar: "ozlem-ural-fatihoglu.webp"
+  email: "ozlem.uralfatihoglu@deu.edu.tr"
+  orcid: "https://orcid.org/0000-0002-5682-5429"
+  scholar: "https://scholar.google.com/citations?user=n4oh0PYAAAAJ"
+  avesis: "https://avesis.deu.edu.tr/ozlem.uralfatihoglu"
+updated: "28 Aralık 2026"
+include: ["_pages"]
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]
+collections:
+  publications:
+    output: false
+  rehber:
+    output: true
+    permalink: /:name.html
+markdown: kramdown
+timezone: Europe/Istanbul

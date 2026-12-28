@@ -1,0 +1,30 @@
+---
+layout: default
+title: Çocuk göz sağlığı ve şaşılık
+section: home
+permalink: /index.html
+---
+<section class="hero">
+ <div class="wrap hero-in">
+  <div class="intro">
+   <p class="kicker">Doç. Dr. Özlem Ural Fatihoğlu</p>
+   <h1>Çocuk göz sağlığı<br>ve <span>şaşılık<svg viewBox="0 0 245 18" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14C65 4 144-4 241 10Q249 12 239 14 115 7 4 18Z" fill="#efb35d"/></svg></span></h1>
+   <p>Dokuz Eylül Üniversitesi Tıp Fakültesi’nde göz hastalıkları uzmanıyım. Çocuklarda görme gelişimi ve şaşılık üzerine çalışıyorum.</p>
+   <div class="actions"><a class="btn" href="aile-rehberi.html">Aile rehberi <svg><use href="#arrow"/></svg></a><a class="plain" href="hakkimda.html">Hakkımda <svg><use href="#chev"/></svg></a></div>
+  </div>
+  {% include author-profile.html %}
+ </div>
+ <svg class="wave" preserveAspectRatio="none" viewBox="0 0 1440 50" aria-hidden="true"><path fill="white" d="M0 15Q291 52 698 24T1440 19V50H0Z"/></svg>
+</section>
+<section class="wrap section focus" id="rehber">
+ <div class="section-head"><h2>Aileler için göz sağlığı</h2><a href="aile-rehberi.html" class="plain">Tüm konular <svg><use href="#arrow"/></svg></a></div>
+ {% include cards.html %}
+</section>
+<div class="wrap">{% include ready.html %}</div>
+<section class="wrap section questions"><div><p class="kicker">Aile rehberi</p><h2>Sık sorulan sorular</h2><a class="plain" href="sorular.html">Tüm sorular <svg><use href="#arrow"/></svg></a></div>
+ <div>{% assign topics = site.rehber | sort: 'order' %}{% for topic in topics limit:4 %}<details><summary>{{ topic.question }}</summary><p>{{ topic.intro }}</p><a class="plain" href="{{ topic.key }}.html">{{ topic.short }} <svg><use href="#arrow"/></svg></a></details>{% endfor %}</div></section>
+<section class="science"><div class="wrap section">
+ <div class="section-head"><h2>Seçili yayınlar</h2><a href="akademik.html" class="plain">Akademik çalışmalar <svg><use href="#arrow"/></svg></a></div>
+ {% assign pubs = site.publications | sort: 'position' %}
+ {% for pub in pubs %}{% if pub.featured %}{% include publication.html %}{% endif %}{% endfor %}
+</div></section>

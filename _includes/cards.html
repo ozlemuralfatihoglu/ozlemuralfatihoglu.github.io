@@ -1,0 +1,9 @@
+<div class="cards">
+ {% assign topics = site.rehber | sort: 'order' %}
+ {% for topic in topics %}
+ <a class="topic tile-{{ topic.order }}" href="{{ topic.key }}.html">
+   <span class="spot art-{{ topic.order }}" aria-hidden="true"></span>
+   <div><h3>{{ topic.short }}</h3><span class="read">İncele <svg><use href="#arrow"/></svg></span></div>
+ </a>
+ {% endfor %}
+</div>

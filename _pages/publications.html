@@ -1,0 +1,33 @@
+---
+layout: single
+section: academic
+permalink: /akademik.html
+title: Akademik çalışmalar
+description: Doç. Dr. Özlem Ural Fatihoğlu’nun göz hastalıkları alanındaki bilimsel yayınları, kitap bölümleri ve sunumları.
+---
+<div class="page-head"><h1>Akademik çalışmalar</h1>
+ <div class="links"><a href="{{ site.author.orcid }}">ORCID <svg><use href="#outside"/></svg></a><a href="{{ site.author.scholar }}">Google Scholar <svg><use href="#outside"/></svg></a><a href="{{ site.author.avesis }}">AVESİS <svg><use href="#outside"/></svg></a></div>
+</div>
+<nav aria-label="Akademik bölümler" class="jump"><a href="#yayinlar">Makaleler</a><a href="#konusmalar">Sunumlar</a><a href="#kitaplar">Kitap bölümleri</a></nav>
+<section id="yayinlar" class="catalog">
+ <h2>Makaleler</h2>
+ <div class="filters js-only">
+ <label class="find"><svg><use href="#lens"/></svg><input type="search" aria-label="Yayınlarda ara" placeholder="Başlık, yazar, dergi veya DOI" maxlength="120"></label>
+ <select aria-label="Konu" id="konu"><option value="">Tüm konular</option><option>Şaşılık</option><option>Çocuk göz sağlığı</option><option>Retina</option><option>Diğer</option></select>
+ <select aria-label="Yıl" id="yil"><option value="">Tüm yıllar</option></select>
+ <button type="button" class="plain clear">Temizle</button></div>
+ <p role="status" class="found">{{ site.publications | size }} makale</p>
+ {% assign pubs = site.publications | sort: 'position' %}
+ {% for pub in pubs %}{% include publication.html %}{% endfor %}
+ <button type="button" class="btn more" hidden>Daha fazla yayın göster</button>
+</section>
+<section id="konusmalar" class="records"><h2>Seçili sunumlar</h2>
+ <article><span>25 Eylül 2026</span><h3><a href="https://www.eposmeeting2026.org/assets/EPOS2026AbstractsBook.pdf#page=31">Pediatric Intravitreal Therapy: A 17-Year Tertiary Center Experience <svg><use href="#outside"/></svg></a></h3><p>51. European Paediatric Ophthalmology Society toplantısı, Bükreş</p></article>
+ <article><span>21 Kasım 2025</span><h3><a href="https://www.abstractagent.com/av4/pro_eventindex.asp?hall=10&amp;pdir=2025tod&amp;plng=eng">Place of Dexamethasone Implant as an Adjunctive Treatment in Coats’ Disease <svg><use href="#outside"/></svg></a></h3><p>Türk Oftalmoloji Derneği 59. Ulusal Kongresi, Antalya</p></article>
+ <article><span>Mayıs 2025</span><h3><a href="{{ site.author.avesis }}/basarilar">Anormal baş pozisyonunun oküler nedenleri ve tedavisi <svg><use href="#outside"/></svg></a></h3><p>Türk Oftalmoloji Derneği, Pediatrik Oftalmoloji ve Şaşılık Birimi, Beceri Aktarım Kursu</p></article>
+</section>
+<section id="kitaplar" class="records"><h2>Kitap bölümleri</h2>
+ <article><span>2025</span><h3><a href="https://www.turkiyeklinikleri.com/article/tr-guclendirme-cerrahileri-112069.html">Güçlendirme Cerrahileri <svg><use href="#outside"/></svg></a></h3><p>Her Yönüyle Şaşılık Cerrahisi, Türkiye Klinikleri, s. 22-29</p></article>
+ <article><span>2025</span><h3><a href="{{ site.author.avesis }}/yayinlar">Sistemik İlaç Tedavilerinin Oftalmik Yan Etkileri <svg><use href="#outside"/></svg></a></h3><p>Kanski Klinik Oftalmoloji, Güneş Tıp Kitabevi, s. 897-901</p></article>
+ <article><span>2023</span><h3><a href="{{ site.author.avesis }}/yayinlar">Teleophthalmology <svg><use href="#outside"/></svg></a></h3><p>Post-Covid-19 Trends in Health Sciences, Nobel Yayınevi, s. 195-206</p></article>
+</section>

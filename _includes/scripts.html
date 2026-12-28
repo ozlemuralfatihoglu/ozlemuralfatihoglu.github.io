@@ -1,0 +1,22 @@
+<dialog id="finder" aria-labelledby="find-label">
+ <div class="search-head"><h2 id="find-label">Sitede ara</h2><button class="round dismiss" aria-label="Kapat"><svg><use href="#close"/></svg></button></div>
+ <label class="find"><svg><use href="#lens"/></svg><input type="search" placeholder="Örn. göz kayması, gözlük, yayınlar" aria-label="Arama sözcüğü" maxlength="120" autocomplete="off" autofocus></label>
+ <div class="matches" aria-live="polite"></div>
+</dialog>
+<template id="search-index">
+ <a href="hazirlik.html" data-type="Aile rehberi" data-terms="çocuğuma nasıl anlatayım hazırlık listesi çanta">İlk muayeneye hazırlık</a>
+ {% assign ordered = site.rehber | sort: 'order' %}
+ {% for topic in ordered %}
+ <a href="{{ topic.key }}.html" data-type="Aile rehberi" data-terms="{{ topic.keywords | escape }} {{ topic.question | escape }} {{ topic.intro | escape }} {% for pair in topic.faq %}{{ pair.q | escape }} {% endfor %}">{{ topic.title | escape }}</a>
+ {% endfor %}
+ <a href="hakkimda.html" data-type="Hakkımda" data-terms="özgeçmiş tıp fakültesi eğitim münih cerrahpaşa hacettepe hakkımda">Doç. Dr. Özlem Ural Fatihoğlu</a>
+ <a href="akademik.html" data-type="Akademik" data-terms="bilimsel akademik araştırma yayınlar makaleler doi">Bilimsel yayınlar</a>
+ <a href="akademik.html#konusmalar" data-type="Akademik" data-terms="konuşmalar epos Bükreş TOD Coats">Bilimsel sunumlar</a>
+ <a href="akademik.html#kitaplar" data-type="Akademik" data-terms="şaşılık cerrahi teleophthalmology">Kitap bölümleri</a>
+ <a href="sorular.html" data-type="Aile rehberi" data-terms="cevaplar sss">Sık sorulan sorular</a>
+ <a href="iletisim.html" data-type="İletişim" data-terms="iletişim adres telefon randevu editör izmir dokuz eylül mail">Kurumsal iletişim</a>
+ {% for paper in site.publications %}
+ <a href="akademik.html#makale-{{ paper.position }}" data-type="Yayın, {{ paper.year }}" data-terms="{{ paper.authors | escape }} {{ paper.venue | escape }} {{ paper.doi }} {{ paper.group | escape }}">{{ paper.title | escape }}</a>
+ {% endfor %}
+</template>
+<script src="assets/js/main.js" defer></script>

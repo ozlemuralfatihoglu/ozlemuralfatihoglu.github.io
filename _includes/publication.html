@@ -1,0 +1,6 @@
+<article class="pub" id="makale-{{ pub.position }}" data-group="{{ pub.group }}" data-year="{{ pub.year }}">
+ <time>{{ pub.year }}</time><div>
+ <p class="venue">{{ pub.venue | escape }}</p>
+ <h3><a href="{{ pub.link | escape }}" target="_blank" rel="noopener noreferrer">{{ pub.title | escape }} <svg><use href="#outside"/></svg></a></h3>
+ <p class="authors">{{ pub.authors | escape }}</p>
+ {% if pub.doi and pub.doi != "" %}<a class="doi" href="https://doi.org/{{ pub.doi }}" target="_blank" rel="noopener noreferrer">DOI {{ pub.doi }}</a>{% endif %}</div></article>
