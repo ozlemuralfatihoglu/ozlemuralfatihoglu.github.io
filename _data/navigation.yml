@@ -4,4 +4,4 @@ main:
   - {title: "Aile rehberi", url: "aile-rehberi.html", section: guide}
   - {title: "Akademik", url: "akademik.html", section: academic}
   - {title: "Sık sorulanlar", url: "sorular.html", section: faq}
-  - {title: "İletişim", url: "iletisim.html", section: contact}
+  - {title: "Randevu ve İletişim", url: "iletisim.html", section: contact}

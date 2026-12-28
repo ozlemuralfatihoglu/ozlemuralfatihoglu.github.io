@@ -13,6 +13,9 @@ author:
   scholar: "https://scholar.google.com/citations?user=n4oh0PYAAAAJ"
   avesis: "https://avesis.deu.edu.tr/ozlem.uralfatihoglu"
 updated: "28 Aralık 2026"
+appointment:
+  phone: "0 (232) 412 98 98"
+  tel: "+902324129898"
 include: ["_pages"]
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]
 collections:

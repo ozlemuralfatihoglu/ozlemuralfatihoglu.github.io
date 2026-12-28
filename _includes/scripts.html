@@ -14,7 +14,8 @@
  <a href="akademik.html#konusmalar" data-type="Akademik" data-terms="konuşmalar epos Bükreş TOD Coats">Bilimsel sunumlar</a>
  <a href="akademik.html#kitaplar" data-type="Akademik" data-terms="şaşılık cerrahi teleophthalmology">Kitap bölümleri</a>
  <a href="sorular.html" data-type="Aile rehberi" data-terms="cevaplar sss">Sık sorulan sorular</a>
- <a href="iletisim.html" data-type="İletişim" data-terms="iletişim adres telefon randevu editör izmir dokuz eylül mail">Kurumsal iletişim</a>
+ <a href="iletisim.html#randevu" data-type="İletişim" data-terms="randevu telefon muayene mesai saatleri öğretim üyesi çağrı merkezi hastane {{ site.appointment.phone }}">Randevu bilgileri</a>
+ <a href="iletisim.html" data-type="İletişim" data-terms="iletişim adres e-posta editör izmir dokuz eylül mail">Kurumsal iletişim</a>
  {% for paper in site.publications %}
  <a href="akademik.html#makale-{{ paper.position }}" data-type="Yayın, {{ paper.year }}" data-terms="{{ paper.authors | escape }} {{ paper.venue | escape }} {{ paper.doi }} {{ paper.group | escape }}">{{ paper.title | escape }}</a>
  {% endfor %}
