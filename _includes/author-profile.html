@@ -1,19 +1,19 @@
 <div class="portrait">
- <img fetchpriority="high" alt="{{ site.author.name }}" src="images/{{ site.author.avatar }}" width="1254" height="1254">
- <svg class="little-glasses" viewBox="0 0 132 72" fill="none" aria-hidden="true" focusable="false" stroke-linecap="round">
-  <g stroke="#fff" stroke-width="12">
-   <path d="M8 29h5m106 0h5M55 35q11-10 22 0"/>
-   <circle cx="34" cy="36" r="23"/><circle cx="98" cy="36" r="23"/>
-  </g>
-  <g stroke-width="5">
-   <path d="M7 29h5m108 0h5M55 35q11-10 22 0" stroke="#146b68"/>
-   <circle cx="34" cy="36" r="23" fill="#e5f7f4" stroke="#15837e"/>
-   <circle cx="98" cy="36" r="23" fill="#fff6e0" stroke="#e49b37"/>
-   <path d="M21 34q1-8 10-11m54 11q1-8 10-11" stroke="#fff"/>
-  </g>
-  <ellipse cx="36" cy="36" rx="5.6" ry="7.5" fill="#15394e"/>
-  <circle cx="38" cy="33" r="1.9" fill="#fff"/>
-  <path d="M89 38q8-12 16 0" stroke="#15394e" stroke-width="4"/>
-  <path d="M22 45h5m78 0h5" stroke="#f4a58b" stroke-width="3.5"/>
+ <svg class="lens" viewBox="0 0 560 510" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+   <linearGradient id="glass" x1="143" y1="460" x2="495" y2="68" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#fcdead"/><stop offset=".32" stop-color="#d8e9cc"/><stop offset=".72" stop-color="#adddd0"/><stop offset="1" stop-color="#8fcfc9"/>
+   </linearGradient>
+   <linearGradient id="rim" x1="55" y1="369" x2="384" y2="12" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#449d91" stop-opacity=".15"/><stop offset=".55" stop-color="#3f9a91"/><stop offset="1" stop-color="#3f9a91" stop-opacity="0"/>
+   </linearGradient>
+   <radialGradient id="ground"><stop stop-color="#285f51" stop-opacity=".16"/><stop offset="1" stop-color="#285f51" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#glass)" d="M91 265C86 135 211 46 332 38C470 29 536 112 532 241C527 364 424 472 283 475C168 478 95 379 91 265Z"/>
+  <path stroke="url(#rim)" stroke-width="1.7" d="M81 343C30 170 148 17 301 19C409 20 498 113 506 207"/>
+  <path stroke="#e7b46b" stroke-linecap="round" stroke-width="2.5" d="M477 390C452 427 395 463 335 470"/>
+  <ellipse cx="94" cy="445" rx="105" ry="13" fill="url(#ground)"/>
  </svg>
+ <img class="doctor" fetchpriority="high" alt="{{ site.author.name }}" src="images/{{ site.author.avatar }}" width="1254" height="1254">
+ <img class="reader-child" src="images/kucuk-kasif.webp" width="640" height="640" alt="" aria-hidden="true">
 </div>
