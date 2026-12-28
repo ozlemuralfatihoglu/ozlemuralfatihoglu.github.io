@@ -55,6 +55,10 @@ a,button,summary,.spot{transition:color .18s,background .2s,transform .22s}
 .portrait{position:relative;aspect-ratio:560/510;display:grid;place-items:center;width:100%}
 .portrait img{width:76%;border-radius:50%;outline:5px solid #fff;box-shadow:0 12px 34px #1659501c;aspect-ratio:1;object-fit:cover}
 .little-glasses{position:absolute;left:12%;bottom:14%;width:23%;height:auto;transform:rotate(-11deg);filter:drop-shadow(0 4px 5px #16595018);pointer-events:none}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .little-glasses{transition:transform .32s ease}
+ .portrait:hover .little-glasses{transform:translateY(-5%) rotate(-4deg)}
+}
 .wave{position:absolute;bottom:-1px;left:0;width:100%;height:44px;pointer-events:none}
 .section{padding-block:72px}
 .focus{padding-top:42px}
